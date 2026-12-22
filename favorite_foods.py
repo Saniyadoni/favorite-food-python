@@ -2,6 +2,8 @@
 
 foods = ["Pizza", "Burger", "Dosa", "Ice Cream"]
 
+foods.insert(2,"shorma")
+
 prices = (100, 80, 40, 60)
 
 print("My Favourite Foods:")
